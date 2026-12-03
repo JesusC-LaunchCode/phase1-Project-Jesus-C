@@ -2,13 +2,14 @@ export const restaurants = [
     {
         id: 1,
         name: "Mahalo Hawaiian BBQ",
-        description: "sServing authentic Hawaiian plates",
+        description: "Serving authentic Hawaiian plates",
         rating: 4.8,
         hours: "11:00am - 9:30pm",
         location: "117 South St, Philadelphia, PA 19147",
         Phone: "(215)-876-9709",
         website: "https://www.mahalophilly.com/",
-        reservation: false
+        reservation: false,
+        imageId:"1I0KO1sjw6kg0Pvc4zTa7NRFMjs-k5vuL",
     },
         {
         id: 2,
@@ -19,7 +20,8 @@ export const restaurants = [
         location: "1936 S Christopher Columbus Blvd, Philadelphia, PA 19148",
         Phone: "(215)-551-8000",
         website: "https://hookreel.com/location/southphiladelphia/",
-        reservation: false
+        reservation: false,
+        imageId: "15lW8YV87ZdCBugo-zV2eQh_CsBRq64Bd",
     },
         {
         id: 3,
@@ -30,7 +32,8 @@ export const restaurants = [
         location: "3101 S 13th St, Philadelphia, PA 19148",
         Phone: "(215)-986-2848",
         website: "https://www.macalusosphilly.com/",
-        reservation: true
+        reservation: true,
+        imageId: "1Zn1xkaOzVotAL8UuOBewJom2YCAOnoP_",
     },
         {
         id: 4,
@@ -41,7 +44,8 @@ export const restaurants = [
         location: "425 S Broad St, Philadelphia, PA 19147",
         Phone: "(215)-220-6359",
         website: "https://www.oroshisushiomakase.com/",
-        reservation: true
+        reservation: true,
+        imageId: "1p7X0Fn0gsYFax3QdRvfWBKoBXamV_6ME",
     },
         {
         id: 5,
@@ -52,7 +56,8 @@ export const restaurants = [
         location: "1723 Locust St, Philadelphia, PA 19103",
         Phone: "(215)-642-0020",
         website: "https://vialocusta.com/",
-        reservation: true
+        reservation: true,
+        imageId: "1SlDpaabeBk1a3AOBGuNRZ54lma_oMAO_",
     },
         {
         id: 6,
@@ -63,7 +68,8 @@ export const restaurants = [
         location: "1516 Sansom St 2nd Floor, Philadelphia, PA 19102",
         Phone: "(215)-383-1200",
         website: "http://www.missiontaqueria.com/",
-        reservation: true
+        reservation: true,
+        imageId: "1DgKJw5_2hFpxt0-_Vvv_VPGKHcKoQPvR",
     },
         {
         id: 7,
@@ -74,7 +80,8 @@ export const restaurants = [
         location: "701 S 50th St, Philadelphia, PA 19143",
         Phone: "NA",
         website: "https://www.carboncopyphilly.com/",
-        reservation: false
+        reservation: false,
+        imageId: "1ORgym10WxEOp3OO5oeOO3sGpni8KKpd9",
     },
         {
         id: 8,
@@ -85,7 +92,8 @@ export const restaurants = [
         location: "4533 Baltimore Ave, Philadelphia, PA 19143",
         Phone: "(215)-921-6558",
         website: "http://dorobetphilly.com/",
-        reservation: false
+        reservation: false,
+        imageId: "1Mx0QK9hfyIlkWu8Negh4DsCQfQvHdC5D",
     },
         {
         id: 9,
@@ -96,7 +104,8 @@ export const restaurants = [
         location: "825 Baltimore Pike, Springfield Township, PA 19064",
         Phone: "(484)-472-8799",
         website: "https://www.seoulbbqandhotpot.com/",
-        reservation: true
+        reservation: true,
+        imageId: "1m-77tJ2xYbb2i35hxgCJsQuAOXE2OnVK",
     },
         {
         id: 10,
@@ -107,7 +116,8 @@ export const restaurants = [
         location: "538 N 4th St, Philadelphia, PA 19123",
         Phone: "(267)-817-7007",
         website: "https://delrossisrestaurant.com/",
-        reservation: true
+        reservation: true,
+        imageId: "1aNUmyOTQOLfCHadNSqGlJoCOk8mwdGIG",
     },
             {
         id: 11,
@@ -118,7 +128,8 @@ export const restaurants = [
         location: "1232 N Front St, Philadelphia, PA 19122",
         Phone: "(267)-858-4325",
         website: "http://middlechildphilly.com/",
-        reservation: true
+        reservation: true,
+        imageId: "1yk0UsWi7CsV8Xu2VdFxMnHA-mnX8dYel",
     },
             {
         id: 12,
@@ -129,6 +140,7 @@ export const restaurants = [
         location: "4800 Baltimore Ave, Philadelphia, PA 19143",
         Phone: "(215)-727-8247",
         website: "https://thegoldstandardcafe.com/?utm_source=google",
-        reservation: false
+        reservation: false,
+        imageId: "19OuhiOjshhLPN9W0_X7HkqOpB70wuyyo",
     }
 ];
