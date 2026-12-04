@@ -1,20 +1,35 @@
 import RestaurantCard from "./RestaurantCard.jsx";
-import { restaurants } from "./restaurants.js";
+import { useNavigate } from "react-router";
 
-const RestaurantDisplay = ({ restaurant }) => {
+const RestaurantDisplay = ({ restaurant, addFavoriteRestaurant, favorites = [] }) => {
+    const navigate = useNavigate();
+
+    const isFavoriteRestaurant = Boolean(favorites.find((favorite) => favorite.id === restaurant.id))
 
         const getImageURL = () => {
             const domain = "drive.google.com";
             const path = "/thumbnail?id=";
-        return "https://" + domain + path + restaurant.imageId + "&sz=w200";
+        return "https://" + domain + path + restaurant.imageId;
     };
 
+    const handleLikeClick = () => {
+        if(addFavoriteRestaurant) {
+            addFavoriteRestaurant(restaurant);
+        }
+      
+    };
 
     return (
         <RestaurantCard>
             <img className="restaurant-images" src={getImageURL()} alt={`Image of ${restaurant.name}`}/>
-            <h2>{restaurant.name}</h2>
-            <p>{restaurant.description}</p>
+            <h3 className="image-title">{restaurant.name}</h3>
+            <h4 className="image-description">{restaurant.description}</h4>
+
+            <div className="like-button">
+           {addFavoriteRestaurant && 
+            (<button onClick={handleLikeClick} className={isFavoriteRestaurant ? "red-heart" : "grey-heart"}>♥</button>
+           )}
+           </div>
         </RestaurantCard>
     );
 };

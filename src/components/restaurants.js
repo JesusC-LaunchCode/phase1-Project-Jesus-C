@@ -2,7 +2,7 @@ export const restaurants = [
     {
         id: 1,
         name: "Mahalo Hawaiian BBQ",
-        description: "Serving authentic Hawaiian plates",
+        description: "Serving authentic Hawaiian plates with fresh ingredients",
         rating: 4.8,
         hours: "11:00am - 9:30pm",
         location: "117 South St, Philadelphia, PA 19147",
@@ -62,7 +62,7 @@ export const restaurants = [
         {
         id: 6,
         name: "Mission Taqueria",
-        description: "Serving cocktails, aguas frescas and tacos",
+        description: "Serving cocktails, aguas frescas and tacos and homemade fresh tortillas",
         rating: 4.5,
         hours: "11:30am - 10:00pm",
         location: "1516 Sansom St 2nd Floor, Philadelphia, PA 19102",
@@ -83,6 +83,7 @@ export const restaurants = [
         reservation: false,
         imageId: "1ORgym10WxEOp3OO5oeOO3sGpni8KKpd9",
     },
+    
         {
         id: 8,
         name: "Doro Bet",

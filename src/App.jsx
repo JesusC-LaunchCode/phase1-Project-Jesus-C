@@ -1,25 +1,35 @@
-import { Routes, Route} from "react-router"
+import { Routes, Route, Navigate } from "react-router"
+import { useState } from "react";
 import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
 import './App.css'
-import { restaurants } from "./components/restaurants.js";
-import RestaurantDisplay from "./components/RestaurantDisplay.jsx";
+import HomePage from "./components/HomePage.jsx";
+import FavoritePage from "./components/FavoritePage.jsx";
+import ContactPage from "./components/ContactPage.jsx";
+
 
 function App() {
+  const [favorites, setFavorites] = useState([]);
 
-  let restaurantJSX = restaurants.map((restaurant) => {
-    return <RestaurantDisplay key={restaurant.id} restaurant={restaurant}/>
-  });
+  const addFavoriteRestaurant = (restaurant) => {
+  
+
+    if(!favorites.find((favorite) => favorite.id === restaurant.id)) {
+      setFavorites([...favorites, restaurant])
+    }
+
+  }
 
   return (
     
     <div>
       <Header/>
-      <h1>Restaurants</h1>
-      <div className="restaurant-card-container">
-    
-        {restaurantJSX}
-      </div>
+      <Routes>
+        <Route path="/" element={<HomePage addFavoriteRestaurant={addFavoriteRestaurant} favorites={favorites}/>}/>
+        <Route path= "/favorite" element={<FavoritePage favorites={favorites}/>} />
+        <Route path= "/contact" element={<ContactPage />} />
+        <Route path="*" element={<Navigate to="/" />} />
+        </Routes>
       <Footer/>
 
     </div>
