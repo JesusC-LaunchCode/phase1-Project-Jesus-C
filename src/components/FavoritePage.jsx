@@ -1,7 +1,7 @@
 import { Link } from 'react-router';
 import RestaurantDisplay from './RestaurantDisplay';
 
-const FavoritePage = ({ favorites }) => {
+const FavoritePage = ({ favorites, addFavoriteRestaurant }) => {
     return (
         <main>
             <div className="content-page">
@@ -9,7 +9,7 @@ const FavoritePage = ({ favorites }) => {
 
                 <div className='restaurant-card-container'>
                     {favorites.map((restaurant) => (
-                        <RestaurantDisplay key={restaurant.id} restaurant={restaurant}/>
+                        <RestaurantDisplay key={restaurant.id} restaurant={restaurant} favorites={favorites} addFavoriteRestaurant={addFavoriteRestaurant}/>
                     ))}
                 </div>
            </div>

@@ -12,7 +12,7 @@ const RestaurantDisplay = ({ restaurant, addFavoriteRestaurant, favorites = [] }
         return "https://" + domain + path + restaurant.imageId;
     };
 
-    const handleLikeClick = () => {
+    const handleClick = () => {
         if(addFavoriteRestaurant) {
             addFavoriteRestaurant(restaurant);
         }
@@ -27,7 +27,8 @@ const RestaurantDisplay = ({ restaurant, addFavoriteRestaurant, favorites = [] }
 
             <div className="like-button">
            {addFavoriteRestaurant && 
-            (<button onClick={handleLikeClick} className={isFavoriteRestaurant ? "red-heart" : "grey-heart"}>♥</button>
+            (<button onClick={handleClick} className="heart-button">
+                {isFavoriteRestaurant ? '❤️' : '♡' }</button>
            )}
            </div>
         </RestaurantCard>

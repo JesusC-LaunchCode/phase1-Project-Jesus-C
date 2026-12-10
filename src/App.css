@@ -83,13 +83,3 @@ footer {
     bottom: 15;
     
 }
-.grey-heart {
-    color:rgb(94, 96, 96);
-    background: none;
-    cursor: pointer;
-}
-.red-heart {
-    color: rgb(252, 8, 8);
-    background: none;
-    cursor: pointer;
-}

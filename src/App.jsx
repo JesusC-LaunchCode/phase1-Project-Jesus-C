@@ -12,6 +12,7 @@ function App() {
   const [favorites, setFavorites] = useState([]);
 
   const addFavoriteRestaurant = (restaurant) => {
+    setFavorites((removeFavorite) => removeFavorite.filter((favorite) => favorite.id !== restaurant.id));
   
 
     if(!favorites.find((favorite) => favorite.id === restaurant.id)) {
@@ -26,7 +27,7 @@ function App() {
       <Header/>
       <Routes>
         <Route path="/" element={<HomePage addFavoriteRestaurant={addFavoriteRestaurant} favorites={favorites}/>}/>
-        <Route path= "/favorite" element={<FavoritePage favorites={favorites}/>} />
+        <Route path= "/favorite" element={<FavoritePage favorites={favorites} addFavoriteRestaurant={addFavoriteRestaurant}/>} />
         <Route path= "/contact" element={<ContactPage />} />
         <Route path="*" element={<Navigate to="/" />} />
         </Routes>
