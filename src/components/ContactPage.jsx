@@ -16,10 +16,28 @@ function ContactPage() {
     }));
   };
 
+  const [result, setResult] = useState("");
+  const [isResultVisible, setIsResultVisible] = useState(false);
+
+  const handleSubmit = async (event) => {
+    event.preventDefault();
+    const formData = new FormData(event.target);
+    formData.append("access_key", "08b979d4-bfec-4d99-b188-eff1d39cc86e");
+
+    const response = await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      body: formData,
+    });
+
+    const data = await response.json();
+    setResult(data.success ? "Success" : "Error");
+    setIsResultVisible(true);
+  };
+
   return (
     <main>
       <h1 style={{ textAlign: "center" }}>Let's talk</h1>
-      <form className="feedback-page">
+      <form className="feedback-page" onSubmit={handleSubmit}>
         <p>Please share your thoughts with us! We'd love to hear from you.</p>
 
         <label htmlFor="name">Name:</label>
@@ -57,8 +75,14 @@ function ContactPage() {
         ></textarea>
 
         <button type="submit">Submit</button>
-
       </form>
+      {isResultVisible ? (
+        result == "Success" ? (
+          <p style={{ textAlign: "center" }}>Message sent successfully!</p>
+        ) : (
+          <p style={{ textAlign: "center" }}>Failed to send message.</p>
+        )
+      ) : null}
     </main>
   );
 }
