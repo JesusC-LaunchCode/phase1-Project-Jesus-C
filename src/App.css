@@ -83,3 +83,17 @@ footer {
     bottom: 15;
     
 }
+
+.random-restaurant-container {
+    display: flex;
+    width: 100%;
+    padding: 15px;
+    border: 2px solid rgb(122, 122, 121);
+    border-radius: 5px;
+    background-color: rgb(95, 95, 95);
+    justify-content: center;
+    align-items: center;
+    box-shadow: 5px 4px 5px rgba(8, 8, 8, 1);
+
+
+}
