@@ -6,6 +6,7 @@ import "./App.css";
 import HomePage from "./components/HomePage.jsx";
 import FavoritePage from "./components/FavoritePage.jsx";
 import ContactPage from "./components/ContactPage.jsx";
+import CalenderEvent from "./components/CalenderEvent.jsx";
 
 function App() {
   const [favorites, setFavorites] = useState([]);
@@ -43,6 +44,7 @@ function App() {
           }
         />
         <Route path="/contact" element={<ContactPage />} />
+        <Route path="/google-calendar" element={<CalenderEvent />} />
         <Route path="*" element={<Navigate to="/" />} />
       </Routes>
       <Footer />
