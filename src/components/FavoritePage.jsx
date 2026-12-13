@@ -1,4 +1,3 @@
-import { Link } from "react-router";
 import RestaurantDisplay from "./RestaurantDisplay";
 
 const FavoritePage = ({ favorites, addFavoriteRestaurant }) => {

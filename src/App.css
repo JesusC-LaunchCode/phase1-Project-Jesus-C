@@ -1,112 +1,104 @@
 html {
-    font-size: clamp(10px, 2vw, 20px);
-    height: 100vh;
-    box-sizing: border-box;
+  font-size: clamp(10px, 2vw, 20px);
+  height: 100vh;
+  box-sizing: border-box;
 }
 
 body {
-    background-color: rgb(246, 236, 214);
-    color: rgb(0, 0, 0);
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    min-height: 100vh;
-    margin: 0;
-    padding: 0;
-    overflow-x: hidden;
-    
+  background-color: rgb(246, 236, 214);
+  color: rgb(0, 0, 0);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
 }
 header {
-    flex-direction: column;
-    align-items: flex-start;
-    background-color: rgba(105, 189, 142, 0.674);
-    padding: 15px;
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: rgba(105, 189, 142, 0.674);
+  padding: 15px;
 }
 
 footer {
-    display: flex;
-    flex-direction: column;
-    position: fixed;
-    align-items: center;
-    background-color: rgba(105, 189, 142, 0.674);
-    left: 0;
-    bottom: 0;
-    width: 100%;
-    padding: 10px;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  align-items: center;
+  background-color: rgba(105, 189, 142, 0.674);
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  padding: 10px;
 }
 
 #body-container {
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
 .restaurant-card {
-    display: inline-block;
-    vertical-align: top;
-    text-align: center;
-    box-sizing: border-box;
-    color: rgb(77, 68, 58);
-    font-size: 13px;
-    background-color: azure;
-    width: 12%;
-    height: 350px;
-    margin: 0 10px 10px 0;
-    padding: 10px;
-    border: none;
-    border-radius: 6px;
-    box-shadow: 0px 2px 10px rgba(8, 8, 8, 0.674);
-
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+  box-sizing: border-box;
+  color: rgb(77, 68, 58);
+  font-size: 13px;
+  background-color: azure;
+  width: 12%;
+  height: 350px;
+  margin: 0 10px 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0px 2px 10px rgba(8, 8, 8, 0.674);
 }
 
 .restaurant-images {
-    width: 280px;
-    height: 200px;
+  width: 280px;
+  height: 200px;
 }
 
 .nav-menu {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    gap: 12px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    
-
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
 .like-button {
-    display: flex;
-    justify-content: end;
-    position: absolute;
-    bottom: 15;
-    
+  display: flex;
+  justify-content: end;
+  position: absolute;
+  bottom: 15;
 }
 
 .random-restaurant-container {
-    display: flex;
-    width: 100%;
-    padding: 15px;
-    border: 2px solid rgb(122, 122, 121);
-    border-radius: 5px;
-    background-color: rgb(95, 95, 95);
-    justify-content: center;
-    align-items: center;
-    box-shadow: 5px 4px 5px rgba(8, 8, 8, 1);
-
-
+  display: flex;
+  width: 100%;
+  padding: 15px;
+  border: 2px solid rgb(122, 122, 121);
+  border-radius: 5px;
+  background-color: rgb(95, 95, 95);
+  justify-content: center;
+  align-items: center;
+  box-shadow: 5px 4px 5px rgba(8, 8, 8, 1);
 }
 
-.feedback-page{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
+.feedback-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
 }
-.image-description{
-    font-size: 8px;
-    color: rgb(0, 0, 0);
-    margin: 2px 0;
+.image-description {
+  font-size: 8px;
+  color: rgb(0, 0, 0);
+  margin: 2px 0;
 }

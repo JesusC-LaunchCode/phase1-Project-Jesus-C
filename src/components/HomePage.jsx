@@ -1,4 +1,3 @@
-import { Link } from "react-router";
 import { restaurants } from "./restaurants";
 import RestaurantDisplay from "./RestaurantDisplay";
 import { useState } from "react";

@@ -1,7 +1,5 @@
 import RestaurantCard from "./RestaurantCard.jsx";
 import { useNavigate } from "react-router";
-import calendarEvent from "./CalenderEvent.jsx";
-
 
 const RestaurantDisplay = ({
   restaurant,
@@ -16,7 +14,7 @@ const RestaurantDisplay = ({
 
   const getImageURL = () => {
     const domain = "drive.google.com/thumbnail?id=";
-    return "https://"+ domain + restaurant.imageId;
+    return "https://" + domain + restaurant.imageId;
   };
 
   const handleClick = () => {
@@ -34,16 +32,23 @@ const RestaurantDisplay = ({
       />
       <h4 className="image-title">{restaurant.name}</h4>
       <div className="image-description">
-      <h5>{restaurant.description}</h5>
-      <h5>{restaurant.location}</h5>
+        <h5>{restaurant.description}</h5>
+        <h5>{restaurant.location}</h5>
       </div>
-      <h5><a href={restaurant.website} target="_blank"className="image-description">Visit Website</a></h5>
+      <h5>
+        <a
+          href={restaurant.website}
+          target="_blank"
+          className="image-description"
+        >
+          Visit Website
+        </a>
+      </h5>
       <div className="like-button">
         {addFavoriteRestaurant && (
           <button onClick={handleClick} className="heart-button">
             {isFavoriteRestaurant ? "❤️" : "♡"}
           </button>
-
         )}
       </div>
       <div className="calendar-event">
