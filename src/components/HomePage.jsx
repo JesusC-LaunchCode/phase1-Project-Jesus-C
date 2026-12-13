@@ -10,17 +10,30 @@ const HomePage = ({ addFavoriteRestaurant, favorites = [] }) => {
   };
   return (
     <main>
-      <h1>Welcome!</h1>
-      <h2>Let us choose a restaurant for you</h2>
-      <div className="random-restaurant-container">
-        <p className="random-restaurant-text">
-          Random restaurant generator: {restaurant.name}
-        </p>
+      <h1 style={{ textAlign: 'center' }}>Wanna hang out?</h1>
+      <h2 style={{ textAlign: 'center' }}>Let us choose a restaurant for you!</h2>
 
-        <button className="random-restaurant-button" onClick={randomRestaurant}>
-          Generate Random Restaurant
-        </button>
+      <div className="random-restaurant-container">
+        <form className="search-bar" onSubmit={(e) => e.preventDefault()}>
+          <input className="search-bar-input"
+            type="text"
+            value={restaurant.name}
+            onChange={(e) =>
+              setRestaurants({ ...restaurant, name: e.target.value })
+            }
+            placeholder="Let us choose your next restaurant..."
+          />
+
+          <button
+            className="random-restaurant-button"
+            onClick={randomRestaurant}
+          >
+            Pick for me!
+          </button>
+        </form>
       </div>
+
+      <h3 style={{ textAlign: 'center' }}>Or choose from our list of restaurants!</h3>
 
       <div className="restaurant-card-container">
         {restaurants.map((restaurant) => (
