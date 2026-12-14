@@ -1,16 +1,18 @@
 import { restaurants } from "./restaurants";
 import RestaurantDisplay from "./RestaurantDisplay";
 import { useState } from "react";
-import { ClimbingBoxLoader } from "react-spinners";
+import LoadingSpinner from "./LoadingSpinner";
 
 const HomePage = ({ addFavoriteRestaurant, favorites = [] }) => {
   const [restaurant, setRestaurants] = useState(restaurants);
   const [loading, setLoading] = useState(false);
 
+
   const randomRestaurant = () => {
     setLoading(true);
 
-    setTimeout(() => {
+      setTimeout(() => {
+
       const randomIndex = Math.floor(Math.random() * restaurants.length);
       setRestaurants(restaurants[randomIndex]);
       setLoading(false);
@@ -35,10 +37,10 @@ const HomePage = ({ addFavoriteRestaurant, favorites = [] }) => {
             }
             placeholder="Let us choose your next restaurant..."
           />
-          {/*Using npmjs with a loading animation*/}
+          {/*Using my animation spinner*/}
           {loading ? (
             
-            <ClimbingBoxLoader size={10} color={"#faa340"} loading={loading} />
+            <LoadingSpinner />
           ) : (
             <button
               className="random-restaurant-button"
