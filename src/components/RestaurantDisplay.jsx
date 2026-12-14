@@ -30,10 +30,14 @@ const RestaurantDisplay = ({
         src={getImageURL()}
         alt={`Image of ${restaurant.name}`}
       />
-      <h4 className="image-title">{restaurant.name}</h4>
+      <h5 className="image-title">
+        <span>{restaurant.name}</span>
+        <span>{restaurant.rating}⭐</span>
+      </h5>
       <div className="image-description">
-        <h5>{restaurant.description}</h5>
-        <h5>{restaurant.location}</h5>
+        <p>{restaurant.description}</p>
+        <p>Location: {restaurant.location}</p>
+        <p>Hours: {restaurant.hours}</p>
       </div>
       <h5>
         <a
