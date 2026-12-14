@@ -7,12 +7,10 @@ const HomePage = ({ addFavoriteRestaurant, favorites = [] }) => {
   const [restaurant, setRestaurants] = useState(restaurants);
   const [loading, setLoading] = useState(false);
 
-
   const randomRestaurant = () => {
     setLoading(true);
 
-      setTimeout(() => {
-
+    setTimeout(() => {
       const randomIndex = Math.floor(Math.random() * restaurants.length);
       setRestaurants(restaurants[randomIndex]);
       setLoading(false);
@@ -37,9 +35,8 @@ const HomePage = ({ addFavoriteRestaurant, favorites = [] }) => {
             }
             placeholder="Let us choose your next restaurant..."
           />
-          {/*Using my animation spinner*/}
+          {/*Using my animation spinner with a setTimer to replicate a loading screen.*/}
           {loading ? (
-            
             <LoadingSpinner />
           ) : (
             <button

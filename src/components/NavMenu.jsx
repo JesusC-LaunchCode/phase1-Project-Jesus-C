@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-
+{/*Creating a nav menu that will route the user to the designated path*/}
 const NavMenu = () => {
   return (
     <nav>

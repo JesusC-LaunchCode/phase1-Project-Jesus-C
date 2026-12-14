@@ -9,8 +9,8 @@ import ContactPage from "./components/ContactPage.jsx";
 import CalenderEvent from "./components/CalenderEvent.jsx";
 
 function App() {
-  const [favorites, setFavorites] = useState([]);
 
+  const [favorites, setFavorites] = useState([]);
   const addFavoriteRestaurant = (restaurant) => {
     setFavorites((removeFavorite) =>
       removeFavorite.filter((favorite) => favorite.id !== restaurant.id),

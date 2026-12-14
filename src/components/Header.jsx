@@ -1,6 +1,6 @@
 import NavMenu from "./NavMenu";
 import assets from "../assets/Logo.jpg";
-
+{/*Created component to hold the title and logo along with the NavMenu*/}
 const Header = () => {
   return (
     <header>

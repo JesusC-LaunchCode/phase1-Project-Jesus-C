@@ -14,7 +14,7 @@ function ContactPage() {
       [name]: value,
     }));
   };
-
+{/*Using web3forms.com to handle taking the users input and sending an email with the user input.*/}
   const [result, setResult] = useState("");
   const [isResultVisible, setIsResultVisible] = useState(false);
 
