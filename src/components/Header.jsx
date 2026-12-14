@@ -6,7 +6,7 @@ const Header = () => {
         <header>
             <div id="header">
                 <img className= "logo-img" src={assets} alt="When and Where logo"/>
-                <strong>When&Where</strong>
+                <h2><strong>When&Where</strong></h2>
             </div>
             <NavMenu />
         </header>
