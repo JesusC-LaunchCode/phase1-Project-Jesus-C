@@ -52,13 +52,13 @@ const RestaurantDisplay = ({
         {addFavoriteRestaurant && (
           <button onClick={handleClick} className="heart-button">
             {isFavoriteRestaurant ? "❤️" : "♡"}
-          </button>
-        )}
-      </div>
       <div className="calendar-event">
         <button type="button" onClick={() => navigate("/google-calendar")}>
           Add to Google Calendar
         </button>
+      </div>
+          </button>
+        )}
       </div>
     </RestaurantCard>
   );

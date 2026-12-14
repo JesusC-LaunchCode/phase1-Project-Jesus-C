@@ -12,6 +12,7 @@ body {
   margin: 0;
   padding: 0;
   overflow-x: hidden;
+  padding-bottom: 50px;
 }
 
 header {
@@ -30,6 +31,7 @@ footer {
   left: 0;
   bottom: 0;
   width: 100%;
+  height: 3%;
   padding: 10px;
 }
 
@@ -76,10 +78,17 @@ footer {
 }
 
 .like-button {
-  display: flex;
-  justify-content: end;
-  position: absolute;
-  bottom: 15;
+  padding: 5px 10px;
+  font-size: 16px;
+  border-radius: 3px;
+  cursor: pointer;
+  
+}
+.heart-button{
+    font-size: 20px;
+    background-color: rgb(246, 236, 214);
+    border-radius: 1px;
+    cursor: pointer;
 }
 
 .random-restaurant-container {
@@ -112,6 +121,7 @@ footer {
     margin-top: 10px;
     font-size: 16px;
     font-family: Arial, Helvetica, sans-serif;
+    margin-top: auto;
     }
 
 .search-bar {
@@ -159,4 +169,18 @@ footer {
 .logo-img{
   width: 50px;
   height: auto;
+}
+.calendar-event{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3px;
+    border: 1px solid rgb(228, 230, 215);
+    border-radius: 1px;
+    background-color: rgb(228, 230, 215);
+    margin-top: auto;
+    cursor: pointer;
+    
+    
 }
