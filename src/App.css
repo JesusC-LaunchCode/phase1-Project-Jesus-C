@@ -5,7 +5,7 @@ html {
 }
 
 body {
-  background-color: #FCDFA6;
+  background-color: #fcdfa6;
   color: rgb(0, 0, 0);
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   min-height: 100vh;
@@ -18,13 +18,11 @@ body {
 header {
   flex-direction: column;
   align-items: flex-start;
-  background-color: #AAC0AA;
+  background-color: #aac0aa;
   padding: 5px;
   width: 100%;
-  height: 150px;
-  font-family:Verdana, Geneva, Tahoma, sans-serif
-
-
+  height: 100px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 footer {
@@ -32,7 +30,7 @@ footer {
   flex-direction: column;
   position: fixed;
   align-items: center;
-  background-color: #AAC0AA;
+  background-color: #aac0aa;
   left: 0;
   bottom: 0;
   width: 100%;
@@ -40,6 +38,9 @@ footer {
   padding: 10px;
 }
 
+.home-introduction {
+  text-align: center;
+}
 #body-container {
   display: flex;
   flex-direction: column;
@@ -57,10 +58,10 @@ footer {
   background-color: rgb(255, 255, 255);
 }
 .restaurant-card-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
 }
 
 .restaurant-images {
@@ -80,42 +81,39 @@ footer {
   padding: 0;
   font-weight: bold;
   font-size: 18px;
-  font-family:Arial, Helvetica, sans-serif
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 .like-button {
- display: flex;
+  display: flex;
   padding: 5px 10px;
   font-size: 16px;
   border-radius: 3px;
   cursor: pointer;
-  
 }
-.heart-button{
-    display: flex;
+.heart-button {
+  display: flex;
 
-    font-size: 20px;
-    background-color: #F4B886;
-    border-radius: 1px;
-    cursor: pointer;
+  font-size: 20px;
+  background-color: #f4b886;
+  border-radius: 1px;
+  cursor: pointer;
 }
-.calendar-event{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 3px;
-    border-radius: 1px;
-    background-color: #F4B886;
-    margin-top: auto;
-    cursor: pointer;
-    
+.calendar-event {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3px;
+  border-radius: 1px;
+  background-color: #f4b886;
+  margin-top: auto;
+  cursor: pointer;
 }
-.calendar-event:hover{
-    background-color: #b7dca5;
-    transform: translateY(-5px);
+.calendar-event:hover {
+  background-color: #b7dca5;
+  transform: translateY(-5px);
 }
-
 
 .random-restaurant-container {
   display: flex;
@@ -123,11 +121,10 @@ footer {
   padding: 15px;
   border: 1px solid rgb(122, 122, 121);
   border-radius: 3px;
-  background-color: #A18276;
+  background-color: #a18276;
   justify-content: center;
   align-items: center;
   box-shadow: 5px 4px 5px rgba(8, 8, 8, 1);
- 
 }
 
 .feedback-page {
@@ -137,44 +134,46 @@ footer {
   justify-content: center;
   padding: 20px;
   box-shadow: 5px 4px 5px 5px rgb(184, 179, 155);
-
-  .input-data:hover{
-    background-color: #b7dca5;
-    transform: translateY(-5px);
 }
 
+.input-data:hover {
+  background-color: #b7dca5;
+  transform: translateY(-5px);
+}
 
+.feddback-text {
+  height: 50px;
+  text-align: center;
 }
 
 .image-description {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    margin-top: 10px;
-    font-size: 16px;
-    font-family: Arial, Helvetica, sans-serif;
-    margin-top: auto;
-    }
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: auto;
+}
 
 .search-bar {
   display: flex;
-  justify-content:center;
+  justify-content: center;
   margin-bottom: 20px;
   width: 100%;
 }
 .search-bar-input {
- display: flex;
- justify-content: center;
- align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   width: 50%;
   padding: 10px;
   font-size: 16px;
-  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
   border: 3px solid rgb(105, 189, 142);
   border-radius: 4px;
-  
 }
 
 .random-restaurant-button {
@@ -187,57 +186,56 @@ footer {
   border: none;
   border-radius: 5px;
   cursor: pointer;
-  
 }
 
 .image-title {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-    font-size: 18px;
-    font-weight: bold;
-    margin-top: 10px;
-
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 10px;
 }
-.logo-img{
+.logo-img {
   width: 50px;
   height: auto;
 }
+.title-name {
+  margin: 0;
+}
 
 @media screen and (min-width: 380px) {
-    .restaurant-card {
-        flex-direction: column;
-        align-items: center;
-
-    }
+  .restaurant-card {
+    flex-direction: column;
+    align-items: center;
+  }
 }
 @media screen and (min-width: 480px) {
-    .restaurant-card {
- display: flex;
-  flex-direction: column;
-  align-items: center;
-    }
-    .restaurant-images {
-        width: 280px;
-        height: 150px;
-    }
-    .image-description {
-        text-align: center;
-        
-    }
+  .restaurant-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .restaurant-images {
+    width: 280px;
+    height: 150px;
+  }
+  .image-description {
+    text-align: center;
+  }
 }
 @media screen and (min-width: 1024px) {
-    .restaurant-card {
- display: flex;
-  flex-direction: column;
-  align-items: center;
-    }
-    .restaurant-images {
-        width: 280px;
-        height: 200px;
-    }
-    .image-description {
-        text-align: center;
-    }
+  .restaurant-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .restaurant-images {
+    width: 280px;
+    height: 200px;
+  }
+  .image-description {
+    text-align: center;
+  }
 }

@@ -35,9 +35,11 @@ const RestaurantDisplay = ({
         <span>{restaurant.rating}⭐</span>
       </h5>
       <div className="image-description">
-        <p>{restaurant.description}</p>
+        <span>{restaurant.description}</span>
         <p>Location: {restaurant.location}</p>
         <p>Hours: {restaurant.hours}</p>
+        <p>Phone: {restaurant.phone}</p>
+
       </div>
       <h5>
         <a

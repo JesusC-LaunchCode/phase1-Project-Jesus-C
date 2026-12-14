@@ -8,48 +8,51 @@ const HomePage = ({ addFavoriteRestaurant, favorites = [] }) => {
   const [loading, setLoading] = useState(false);
 
   const randomRestaurant = () => {
-    setLoading(true)
+    setLoading(true);
 
     setTimeout(() => {
-    const randomIndex = Math.floor(Math.random() * restaurants.length);
-    setRestaurants(restaurants[randomIndex]);
-    setLoading(false)
-  },3000);
-};
+      const randomIndex = Math.floor(Math.random() * restaurants.length);
+      setRestaurants(restaurants[randomIndex]);
+      setLoading(false);
+    }, 3000);
+  };
 
   return (
-    
     <main>
-      <h1 style={{ textAlign: 'center' }}>Wanna hang out?</h1>
-      <h2 style={{ textAlign: 'center' }}>Let us choose a restaurant for you!</h2>
+      <section className="home-introduction">
+        <h1>Welcome! Wanna hang out?</h1>
+        <h2>Let us choose a restaurant for you!</h2>
+      </section>
 
       <div className="random-restaurant-container">
         <form className="search-bar" onSubmit={(e) => e.preventDefault()}>
-          <input className="search-bar-input"
+          <input
+            className="search-bar-input"
             type="text"
             value={restaurant.name}
             onChange={(e) =>
               setRestaurants({ ...restaurant, name: e.target.value })
             }
             placeholder="Let us choose your next restaurant..."
-            />
-            {
-              loading ?
-            <ClimbingBoxLoader size={20} color={"#eea95a"} loading={loading} />
-
-              : 
-   
-          <button
-          className="random-restaurant-button"
-          onClick={randomRestaurant}
-          >
-            Pick for me!
-          </button>
-          }
+          />
+          {/*Using npmjs with a loading animation*/}
+          {loading ? (
+            
+            <ClimbingBoxLoader size={10} color={"#faa340"} loading={loading} />
+          ) : (
+            <button
+              className="random-restaurant-button"
+              onClick={randomRestaurant}
+            >
+              Pick for me!
+            </button>
+          )}
         </form>
       </div>
 
-      <h3 style={{ textAlign: 'center' }}>Or choose from our list of restaurants!</h3>
+      <h3 style={{ textAlign: "center" }}>
+        Or choose from our list of restaurants that won't disapoint!
+      </h3>
 
       <div className="restaurant-card-container">
         {restaurants.map((restaurant) => (
