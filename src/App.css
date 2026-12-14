@@ -19,7 +19,8 @@ header {
   flex-direction: column;
   align-items: flex-start;
   background-color: rgba(105, 189, 142, 0.674);
-  padding: 15px;
+  padding: 5px;
+
 }
 
 footer {
@@ -78,6 +79,7 @@ footer {
 }
 
 .like-button {
+ display: flex;
   padding: 5px 10px;
   font-size: 16px;
   border-radius: 3px;
@@ -85,6 +87,8 @@ footer {
   
 }
 .heart-button{
+    display: flex;
+
     font-size: 20px;
     background-color: rgb(246, 236, 214);
     border-radius: 1px;
@@ -176,11 +180,17 @@ footer {
     align-items: center;
     justify-content: center;
     padding: 3px;
-    border: 1px solid rgb(228, 230, 215);
     border-radius: 1px;
-    background-color: rgb(228, 230, 215);
+    background-color: rgb(246, 236, 214);
     margin-top: auto;
     cursor: pointer;
     
-    
 }
+@media screen and (min-width: 380px) {
+    .restaurant-card {
+        flex-direction: column;
+        align-items: center;
+
+    }
+}
+
