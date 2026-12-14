@@ -39,7 +39,7 @@ function ContactPage() {
       <form className="feedback-page" onSubmit={handleSubmit}>
         <p>Please share your thoughts with us! We'd love to hear from you.</p>
 
-        <label htmlFor="name">Name:</label>
+        <label className= "input-data" htmlFor="name">Name:</label>
         <input
           type="text"
           id="name"
@@ -50,7 +50,7 @@ function ContactPage() {
           required={true}
         />
 
-        <label htmlFor="email">Email:</label>
+        <label className= "input-data" htmlFor="email">Email:</label>
         <input
           type="email"
           id="email"
@@ -61,7 +61,7 @@ function ContactPage() {
           required={true}
         />
 
-        <label htmlFor="feedback">Feedback:</label>
+        <label className= "input-data" htmlFor="feedback">Feedback:</label>
         <textarea
           id="feedback"
           name="feedback"
